@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Por qué te amo, Phaython 🌹</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@600;700&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="razones-style.css">
+</head>
+<body>
+
+  <div class="bg"></div>
+  <div class="particles" id="particles"></div>
+
+  <div class="machine">
+
+    <!-- TÍTULO -->
+    <div class="title-block">
+      <div class="title-eyebrow">✦ una razón a la vez ✦</div>
+      <div class="title-main">Por qué te amo,<br><span>Phaython</span></div>
+      <div class="title-sub">presiona el botón para descubrirlo</div>
+    </div>
+
+    <!-- DISPLAY -->
+    <div class="display-frame">
+      <div class="display" id="display">
+        <div class="corner-tr">✦</div>
+        <div class="corner-bl">✦</div>
+
+        <div class="reason-number" id="reasonNumber">— razón — / 20</div>
+
+        <div class="reason-text hidden" id="reasonText">
+          Toca el botón para descubrir la primera razón...
+        </div>
+
+        <span class="reason-emoji hidden" id="reasonEmoji">🌹</span>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+
+        <!-- Pantalla final -->
+        <div class="final-screen" id="finalScreen">
+          <div class="final-emoji">♥</div>
+          <div class="final-text">Y así, por siempre.</div>
+          <div class="final-sub">— Kenny</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTÓN -->
+    <div class="btn-wrapper">
+      <button class="btn-reveal" id="btnReveal">Descubrir razón</button>
+      <div class="seen-count" id="seenCount">19 razones esperando</div>
+    </div>
+
+  </div>
+
+  <script src="razones-script.js"></script>
+</body>
+</html>
